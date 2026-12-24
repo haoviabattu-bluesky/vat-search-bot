@@ -2,7 +2,7 @@
 
 Bot tra số VAT của công ty UK và Đức trên vat-search, đọc danh sách từ Google Sheet (hoặc Excel) và ghi kết quả lại vào đúng dòng đó. Chạy trên Windows.
 
-Repo chỉ có code. Mọi key, mật khẩu, ID trang tính nằm trong file `.env` mà mỗi máy tự tạo.
+Repo chỉ có code, kèm key giải captcha dùng chung điền sẵn trong `.env.example`. Mật khẩu, ID trang tính và các key khác nằm trong file `.env` mà mỗi máy tự tạo.
 
 ## Cài đặt
 

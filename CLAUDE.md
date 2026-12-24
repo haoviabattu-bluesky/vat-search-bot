@@ -5,7 +5,7 @@ Trả lời người dùng bằng tiếng Việt. Cài đặt lần đầu: xem 
 ## Quy tắc bắt buộc
 
 - KHÔNG xoá dòng, cột hay dữ liệu trong Google Sheet. Bot chỉ ghi đúng 1 ô VAT đang trống của 1 dòng.
-- KHÔNG đưa key, mật khẩu, email, domain, ID trang tính, tên công ty hay số VAT thật vào code, chú thích, tài liệu hoặc commit. Giá trị riêng chỉ nằm trong `.env`.
+- KHÔNG đưa key, mật khẩu, email, domain, ID trang tính, tên công ty hay số VAT thật vào code, chú thích, tài liệu hoặc commit. Giá trị riêng chỉ nằm trong `.env`. Ngoại lệ duy nhất: `CAPSOLVER_KEY` và `ACHICAPTCHA_KEY` trong `.env.example` là key dùng chung, chủ repo đã cho phép.
 - `.gitignore` là danh sách trắng. Trước mỗi lần push, xem `git ls-files` và `git diff --cached`. Không dùng `git add -f`.
 - KHÔNG kill Chrome theo tên chung. Bot chỉ dùng và chỉ được đóng Chrome có profile `.runtime/bot-profile*` của chính repo này.
 - Luôn chạy bằng `.venv\Scripts\python.exe`, đặt `PYTHONIOENCODING=utf-8`.
